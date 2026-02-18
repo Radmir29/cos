@@ -1,0 +1,16 @@
+nav {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+nav a {
+  font-family: monospace;
+  font-size: 1.3rem;
+  padding: 5px;
+  color: tomato;
+}
+
+nav a:hover {
+  color: rgba(109, 15, 233, 0.913);
+  text-decoration: underline;
+}

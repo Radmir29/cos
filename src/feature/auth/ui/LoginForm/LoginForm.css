@@ -1,0 +1,33 @@
+.form-login {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+}
+
+.form-login input {
+  height: 30px;
+  margin: 5px;
+  border: 1px solid rgb(203, 203, 203);
+}
+
+.form-login label {
+  font-size: 20px;
+  font-family: monospace;
+}
+
+.error {
+  color: red;
+}
+
+.form-login .error-label {
+  border-color: red;
+  border-width: 2px;
+}
+
+.loading {
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ 

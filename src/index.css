@@ -1,0 +1,28 @@
+a,
+ul,
+li {
+  text-decoration: none;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+h1 {
+  text-align: center;
+}
+.btn {
+  font-size: 24px;
+  font-family: monospace;
+}
+
+.btn.btn-primary {
+  background-color: rgb(35, 35, 236);
+  color: white;
+  padding: 5px;
+  border-color: rgb(70, 70, 224);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn.btn-primary:hover {
+  background-color: rgb(1, 1, 179);
+}

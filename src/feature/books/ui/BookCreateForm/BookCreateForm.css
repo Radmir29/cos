@@ -1,0 +1,56 @@
+.form-create-book {
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+}
+
+.form-create-book label {
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.form-create-book input,
+.form-create-book select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.form-create-book .error {
+  margin: 0;
+  font-size: 0.85rem;
+  color: red;
+}
+
+.form-create-book button[type="submit"] {
+  margin-top: 20px;
+  background: #333;
+  color: white;
+  padding: 15px 35px;
+  border-radius: 15px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-create-book button[type="submit"]:hover {
+  background: #555;
+}
+
+.form-toggle {
+  background: #333;
+  color: white;
+  width: 100%;
+  padding: 15px 35px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+
+}
+.form-toggle:hover {
+  background: #555;
+}
+ 
+
+ 
